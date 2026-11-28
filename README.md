@@ -26,7 +26,7 @@ Your high score is saved in your browser's local storage. Sound effects play whe
 No packages or build step are required. With Git and Python 3 installed:
 
 ```bash
-git clone https://github.com/Stackforge-07/SnakeGame.git
+git clone https://github.com/Gautam5471/SnakeGame.git
 cd SnakeGame
 python3 -m http.server 8000
 ```
