@@ -2,7 +2,7 @@
 
 A classic Snake game built with **JavaScript, HTML Canvas, and CSS**.
 
-**[Play the live game →](https://stackforge-07.github.io/SnakeGame/)**
+**[Play the live game →]()**
 
 ## How to play
 
